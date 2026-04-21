@@ -1,0 +1,25 @@
+name: monopose
+description: Rangefinder for your Pinterest pins.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  shared_preferences: ^2.2.3
+  cached_network_image: ^3.3.1
+  provider: ^6.1.2
+  flutter_web_auth_2: ^4.0.1
+  crypto: ^3.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
